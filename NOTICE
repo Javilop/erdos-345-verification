@@ -1,0 +1,15 @@
+Erdős 345. Review files and additional formal deduction by Javi Lopez, with OpenAI Codex, 2026.
+
+Portions of the definitions and theorem statements in Bridge.lean are adapted from
+Formal Conjectures (Apache License 2.0), copyright 2025 and 2026 The Formal Conjectures Authors.
+The definitions are specialized to natural numbers and the namespace has changed.
+https://github.com/google-deepmind/formal-conjectures/blob/1076d77b36b87e3b467fa87052a97951773191e9/FormalConjectures/ErdosProblems/345.lean
+https://github.com/google-deepmind/formal-conjectures/blob/1076d77b36b87e3b467fa87052a97951773191e9/FormalConjecturesForMathlib/NumberTheory/AdditivelyComplete.lean
+
+The proof and its Lean formalization are by Will Howe, Grant Huffman,
+Jensen Kohlmeyer and Liam Kruer. Their repository is fetched at build time.
+https://github.com/Ghuffy1/erdos345/tree/78012848fd02d20ffd2d2dec70fdc7408483f201
+https://github.com/Ghuffy1/erdos345/blob/78012848fd02d20ffd2d2dec70fdc7408483f201/THIRD_PARTY.md
+
+The license in this repository is for the review files. It grants no additional
+rights over code or mathematics fetched from external repositories.
